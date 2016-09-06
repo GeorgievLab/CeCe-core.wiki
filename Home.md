@@ -1,0 +1,1 @@
+CeCe-core is a core library for CeCe simulator. It works as simulator's core part where it's responsible for simulation running, plugins managing and other basic things, but without plugins it's not much usable.
